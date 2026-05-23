@@ -12,7 +12,7 @@
 
 ### 🧠 What I Do
 
-AI Associate Engineer focused on building production-grade AI systems, developer tooling, and SaaS products.  
+AI/ML Engineer focused on building production-grade AI systems, developer tooling, and SaaS products.  
 I work across the full stack — from LLM integrations and agentic pipelines to CLI tools and backend APIs.  
 Terminal native. Shipping > thinking. Sleep optional.
 
