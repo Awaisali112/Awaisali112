@@ -1,7 +1,7 @@
 ## Hi, I'm Muhammad Awais 👋
 
 <div align="center">
-<em>AI Associate Engineer · Builder · Open Source · SaaS</em>
+<em>AI/ML Engineer · Builder · Open Source · SaaS</em>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-awais-4165692b5/)
 [![X](https://img.shields.io/badge/X-Follow-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/Awaisali1895991)
